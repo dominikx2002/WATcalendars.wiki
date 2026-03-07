@@ -15,3 +15,22 @@ sudo apt update && sudo apt upgrade -y
 ```bash
 sudo apt install python3 python3-pip python3-venv -y
 ```
+### 2. Klonowanie repozytorium i izolacja środowiska:
+```bash
+git clone https://github.com/WATcalendars-Project/WATcalendars.git
+cd WATcalendars
+python3 -m venv venv
+source venv/bin/activate
+```
+### 3. Instalacja projektu i Playwright:
+```bash
+pip install --upgrade pip
+pip install -e .
+playwright install chromium
+# Instalacja zależności systemowych dla przeglądarki (wymagane na Linuxie):
+playwright install-deps
+```
+<br>
+<br>
+### <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="40" align="center"> Windows:
+_Instalacja na Linuxie jest zazwyczaj szybsza i mniej problematyczna w kontekście zmiennych środowiskowych._
