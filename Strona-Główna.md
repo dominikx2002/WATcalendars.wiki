@@ -1,4 +1,5 @@
 # **Witaj w dokumentacji WATcalendars!**
+Witaj w oficjalnym kompendium wiedzy projektu WATcalendars. Celem tego repozytorium jest zwiększenie dostępności planów zajęć dla studentów poprzez ich konwersję do formatów natywnych dla urządzeń mobilnych oraz kalendarzy webowych (np. Google Calendar, Apple Calendar).
 ### Geneza projektu dla ciekawskich:
 Projekt WATcalendars powstał z realnej potrzeby przywrócenia funkcjonalności, która w 2024 roku przestała być dostępna dla studentów Wydziału Cybernetyki – łatwego dostępu do planów zajęć w formacie iCal.
 Początkowo stworzyłem prosty skrypt dedykowany wyłącznie mojej grupie, który pobierał dane ze strony HTML i konwertował je na plik kalendarza.
