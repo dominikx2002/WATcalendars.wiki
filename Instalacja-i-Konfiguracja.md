@@ -36,3 +36,14 @@ playwright install-deps
 _W przypadku systemu Windows kluczowe jest upewnienie się, że Python został dodany do zmiennej środowiskowej PATH._
 ### 1. Pobranie Pythona:
 Pobierz instalator Python 3.11+ z [python.org](https://www.python.org/). Podczas instalacji koniecznie zaznacz opcję "Add Python to PATH".
+### 2. Pobieranie Gita:
+Pobierz instalator Gita z [git-smc.com](https://git-scm.com/install/windows) dla Windowsa. Przeklikaj wszystkie opcje, a git będzie gotowy do użycia.
+### 3. Klonowanie repozytorium:
+Za pomocą VSCode w zakładce "Source Control" możesz interaktywnie sklonować repozytorium podając tam link a następnie wybierając ścieżkę gdzie repozytorium ma się zapisać.
+<br> Alternatywnie musisz stworzyć własny folder i w nim za pomocą terminala wykonać komendy:
+```cmd
+# Upewnij się, że jesteś w nowo utworzonym folderze
+git clone 
+```
+> [!WARNING]
+> Nie zapomnij zdefiniować danych usera dla gita
