@@ -5,7 +5,7 @@ Projekt WATcalendars powstał z realnej potrzeby przywrócenia funkcjonalności,
 Początkowo stworzyłem prosty skrypt dedykowany wyłącznie mojej grupie, który pobierał dane ze strony HTML i konwertował je na plik kalendarza.
 Sukces pozwolił na szybkie rozszerzenie wsparcia na wszystkie grupy Wydziału Cybernetyki, udostępniając narzędzie szerszej społeczności.
 Kolejnym krokiem była integracja z publiczną stroną USOS WAT. Dzięki autorskiemu scraperowi system automatycznie pobiera stopnie naukowe oraz nazwiska prowadzących, przypisując je do konkretnych zajęć.
-Aby zapewnić bezobsługowość i stałą aktualność danych, wdrożyłem GitHub Actions. Jest to silnik operujący w chmurze, który o wyznaczonych porach autonomicznie uruchamia cały proces scrapowania bez angażowania zasobów lokalnych.
+<br>Aby zapewnić bezobsługowość i stałą aktualność danych, wdrożyłem GitHub Actions. Jest to silnik operujący w chmurze, który o wyznaczonych porach autonomicznie uruchamia cały proces scrapowania bez angażowania zasobów lokalnych.
 Wdrażanie nowych funkcjonalności skryptów przerodziło się w projekt na skalę wszystkich wydziałów Wojskowej Akademii technicznej.
 ### Co dokładnie robi projekt?
 * Scraping - Automatyczne nawigowanie po stronach wydziałowych WAT oraz systemie USOS przy użyciu biblioteki Playwright. Skrypt symuluje zachowanie użytkownika, aby uzyskać dostęp do dynamicznie ładowanych treści i odnaleźć linki do najnowszych planów zajęć.
