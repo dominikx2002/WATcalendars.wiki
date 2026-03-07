@@ -3,7 +3,23 @@ Witaj w oficjalnym kompendium wiedzy projektu WATcalendars. Celem tego repozytor
 ### Geneza projektu dla ciekawskich:
 Projekt WATcalendars powstał z realnej potrzeby przywrócenia funkcjonalności, która w 2024 roku przestała być dostępna dla studentów Wydziału Cybernetyki – łatwego dostępu do planów zajęć w formacie iCal.
 Początkowo stworzyłem prosty skrypt dedykowany wyłącznie mojej grupie, który pobierał dane ze strony HTML i konwertował je na plik kalendarza.
-Sukces prototypu pozwolił na szybkie rozszerzenie wsparcia na wszystkie grupy Wydziału Cybernetyki, udostępniając narzędzie szerszej społeczności.
-Wzbogacenie danych (USOS): Kolejnym krokiem była integracja z publiczną stroną USOS WAT. Dzięki autorskiemu scraperowi system automatycznie pobiera stopnie naukowe oraz nazwiska prowadzących, przypisując je do konkretnych zajęć.
-Automatyzacja: Aby zapewnić bezobsługowość i stałą aktualność danych, wdrożyłem GitHub Actions. Jest to silnik operujący w chmurze, który o wyznaczonych porach autonomicznie uruchamia cały proces scrapowania bez angażowania zasobów lokalnych.
+Sukces pozwolił na szybkie rozszerzenie wsparcia na wszystkie grupy Wydziału Cybernetyki, udostępniając narzędzie szerszej społeczności.
+Kolejnym krokiem była integracja z publiczną stroną USOS WAT. Dzięki autorskiemu scraperowi system automatycznie pobiera stopnie naukowe oraz nazwiska prowadzących, przypisując je do konkretnych zajęć.
+Aby zapewnić bezobsługowość i stałą aktualność danych, wdrożyłem GitHub Actions. Jest to silnik operujący w chmurze, który o wyznaczonych porach autonomicznie uruchamia cały proces scrapowania bez angażowania zasobów lokalnych.
+Wdrażanie nowych funkcjonalności skryptów przerodziło się w projekt na skalę wszystkich wydziałów Wojskowej Akademii technicznej.
+## Co dokładnie robi projekt?
+* Scraping - 
+* Fetching - 
+* Parsing - 
+* Writing - 
+
+### Moim priorytetem jest, aby WATcalendars nie przestało działać po moim ukończeniu studiów. Strony uczelniane zmieniają się rzadko, ale każda zmiana struktury HTML, funkcjonalności stron typu javaScript, aktualizacja ochrony przed atakami DDoS, czy zwykła zmiana struktury url planów zajęć może "wywalić" scraper.
+
+### W niniejszym Wiki:
+### 1. Wytłumaczę na podstawie diagramu strukturę projektu oraz które do czego odnoszą się dane skrypty.
+### 2. Wyjaśnię każdy skrypt po kolei w niewielkim uproszczeniu.
+### 3. Pokażę, które fragmenty kodu odpowiadają za konkretne elementy na stronie wydziałów.
+### 4. Wytłumaczę w niewielkim stopniu definicje zastosowanych rozwiązań.
+
+Zapraszam do sekcji [[Instalacja i Konfiguracja]], aby przygotować środowisko do pracy.
 
