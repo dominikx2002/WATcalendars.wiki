@@ -16,10 +16,10 @@ Wdrażanie nowych funkcjonalności skryptów przerodziło się w projekt na skal
 ### Moim priorytetem jest, aby WATcalendars nie przestało działać po moim ukończeniu studiów. Strony uczelniane zmieniają się rzadko, ale każda zmiana struktury HTML, funkcjonalności stron typu javaScript, aktualizacja ochrony przed atakami DDoS, czy zwykła zmiana struktury url planów zajęć może "wywalić" scraper.
 
 ### W niniejszym Wiki:
-### 1. Wytłumaczę na podstawie diagramu strukturę projektu oraz które do czego odnoszą się dane skrypty.
-### 2. Wyjaśnię każdy skrypt po kolei w niewielkim uproszczeniu.
-### 3. Pokażę, które fragmenty kodu odpowiadają za konkretne elementy na stronie wydziałów.
-### 4. Wytłumaczę w niewielkim stopniu definicje zastosowanych rozwiązań.
+1. Wytłumaczę na podstawie diagramu strukturę projektu oraz które do czego odnoszą się dane skrypty.
+2. Wyjaśnię każdy skrypt po kolei w niewielkim uproszczeniu.
+3. Pokażę, które fragmenty kodu odpowiadają za konkretne elementy na stronie wydziałów.
+4. Wytłumaczę w niewielkim stopniu definicje zastosowanych rozwiązań.
 
 Zapraszam do sekcji [[Instalacja i Konfiguracja]], aby przygotować środowisko do pracy.
 
