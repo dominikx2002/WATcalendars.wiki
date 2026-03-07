@@ -2,11 +2,11 @@
 Witaj w oficjalnym kompendium wiedzy projektu WATcalendars. Celem tego repozytorium jest zwiększenie dostępności planów zajęć dla studentów poprzez ich konwersję do formatów natywnych dla urządzeń mobilnych oraz kalendarzy webowych (np. Google Calendar, Apple Calendar).
 ### Geneza projektu dla ciekawskich:
 Projekt WATcalendars powstał z realnej potrzeby przywrócenia funkcjonalności, która w 2024 roku przestała być dostępna dla studentów Wydziału Cybernetyki – łatwego dostępu do planów zajęć w formacie iCal.
-Początkowo stworzyłem prosty skrypt dedykowany wyłącznie mojej grupie, który pobierał dane ze strony HTML i konwertował je na plik kalendarza.
-Sukces pozwolił na szybkie rozszerzenie wsparcia na wszystkie grupy Wydziału Cybernetyki, udostępniając narzędzie szerszej społeczności.
-Kolejnym krokiem była integracja z publiczną stroną USOS WAT. Dzięki autorskiemu scraperowi system automatycznie pobiera stopnie naukowe oraz nazwiska prowadzących, przypisując je do konkretnych zajęć.
+<br>Początkowo stworzyłem prosty skrypt dedykowany wyłącznie mojej grupie, który pobierał dane ze strony HTML i konwertował je na plik kalendarza.
+<br>Kolejnym krokiem była integracja z publiczną stroną USOS WAT. Dzięki autorskiemu scraperowi system automatycznie pobiera stopnie naukowe oraz nazwiska prowadzących, przypisując je do konkretnych zajęć.
+<br>Sukces pozwolił na szybkie rozszerzenie wsparcia na wszystkie grupy Wydziału Cybernetyki, udostępniając narzędzie szerszej społeczności.
 <br>Aby zapewnić bezobsługowość i stałą aktualność danych, wdrożyłem GitHub Actions. Jest to silnik operujący w chmurze, który o wyznaczonych porach autonomicznie uruchamia cały proces scrapowania bez angażowania zasobów lokalnych.
-Wdrażanie nowych funkcjonalności skryptów przerodziło się w projekt na skalę wszystkich wydziałów Wojskowej Akademii technicznej.
+<br>Wdrażanie nowych funkcjonalności skryptów przerodziło się w projekt na skalę wszystkich wydziałów Wojskowej Akademii technicznej.
 ### Co dokładnie robi projekt?
 * Scraping - Automatyczne nawigowanie po stronach wydziałowych WAT oraz systemie USOS przy użyciu biblioteki Playwright. Skrypt symuluje zachowanie użytkownika, aby uzyskać dostęp do dynamicznie ładowanych treści i odnaleźć linki do najnowszych planów zajęć.
 * Fetching - Pobieranie surowych zasobów zidentyfikowanych w poprzednim kroku. Obejmuje to pobieranie plików binarnych (np. arkuszy .docx z planami) oraz surowego kodu HTML, które stanowią materiał wejściowy do dalszej obróbki.
