@@ -9,3 +9,5 @@ _Podczas pracy zalecam korzystanie z programu VisualStudioCode. Jest ono wygodne
 ## <img src="https://www.kernel.org/theme/images/logos/tux.png" height="50" align="center"> Linux:
 _Instalacja na Linuxie jest zazwyczaj szybsza i mniej problematyczna w kontekście zmiennych środowiskowych._
 ### 1. Aktualizacja systemu i instalacja Pythona:
+`sudo apt update && sudo apt upgrade -y`
+`sudo apt install python3 python3-pip python3-venv -y`
