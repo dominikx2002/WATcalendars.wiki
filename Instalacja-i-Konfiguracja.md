@@ -33,4 +33,6 @@ playwright install-deps
 <br>
 
 ## <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="40" align="center"> Windows:
-_Instalacja na Linuxie jest zazwyczaj szybsza i mniej problematyczna w kontekście zmiennych środowiskowych._
+_W przypadku systemu Windows kluczowe jest upewnienie się, że Python został dodany do zmiennej środowiskowej PATH._
+### 1. Pobranie Pythona:
+Pobierz instalator Python 3.11+ z [python.org](https://www.python.org/). Podczas instalacji koniecznie zaznacz opcję "Add Python to PATH".
