@@ -13,7 +13,7 @@ Wdrażanie nowych funkcjonalności skryptów przerodziło się w projekt na skal
 * Parsing - Najbardziej złożony etap projektu. Polega na analizie struktury pobranych dokumentów i wyodrębnieniu z nich istotnych informacji: dat, godzin, nazw przedmiotów, sal oraz prowadzących. Na tym etapie dane są czyszczone ze zbędnych znaków i mapowane na ujednolicony model danych.
 * Writing - Zapisywanie przetworzonych informacji do plików wyjściowych. System generuje pliki JSON (baza danych o pracownikach i grupach) oraz pliki ICS (standard iCal), a następnie automatycznie wypycha (push) te zmiany do repozytorium GitHub, udostępniając je użytkownikom.
 
-### Moim priorytetem jest, aby WATcalendars nie przestało działać po moim ukończeniu studiów. Strony uczelniane zmieniają się rzadko, ale każda zmiana struktury HTML, funkcjonalności stron typu javaScript, aktualizacja ochrony przed atakami DDoS, czy zwykła zmiana struktury url planów zajęć może "wywalić" scraper.
+_**Moim priorytetem jest, aby WATcalendars nie przestało działać po moim ukończeniu studiów. Strony uczelniane zmieniają się rzadko, ale każda zmiana struktury HTML, funkcjonalności stron typu javaScript, aktualizacja ochrony przed atakami DDoS, czy zwykła zmiana struktury url planów zajęć może "wywalić" scraper.**_
 
 ### W niniejszym Wiki:
 1. Wytłumaczę na podstawie diagramu strukturę projektu oraz do czego odnoszą się dane skrypty.
