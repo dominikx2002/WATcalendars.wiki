@@ -31,6 +31,6 @@ playwright install chromium
 playwright install-deps
 ```
 <br>
-<br>
-### <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="40" align="center"> Windows:
+
+## <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="40" align="center"> Windows:
 _Instalacja na Linuxie jest zazwyczaj szybsza i mniej problematyczna w kontekście zmiennych środowiskowych._
