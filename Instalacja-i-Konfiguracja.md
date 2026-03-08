@@ -74,6 +74,6 @@ playwright install chromium
 ## Weryfikacja instalacji
 Aby sprawdzić, czy wszystko działa poprawnie, spróbuj uruchomić skrypt testowy pobrany z repozytorium:
 ```bash
-python src/watcalendars/test.py
+python test.py
 ```
 Skrypt ten sprawdzi tylko wersję Pythona, obecność wymaganych folderów oraz czy biblioteki zewnętrzne są zainstalowane.
