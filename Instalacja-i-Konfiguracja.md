@@ -40,10 +40,40 @@ Pobierz instalator Python 3.11+ z [python.org](https://www.python.org/). Podczas
 Pobierz instalator Gita z [git-smc.com](https://git-scm.com/install/windows) dla Windowsa. Przeklikaj wszystkie opcje, a git będzie gotowy do użycia.
 ### 3. Klonowanie repozytorium:
 Za pomocą VSCode w zakładce "Source Control" możesz interaktywnie sklonować repozytorium podając tam link a następnie wybierając ścieżkę gdzie repozytorium ma się zapisać.
-<br> Alternatywnie musisz stworzyć własny folder i w nim za pomocą terminala wykonać komendy:
-```cmd
+<br>
+<br>
+Alternatywnie musisz stworzyć własny folder i w nim za pomocą terminala wykonać komendę:
+```PowerShell
 # Upewnij się, że jesteś w nowo utworzonym folderze
-git clone 
+git clone https://github.com/WATcalendars-Project/WATcalendars.git
 ```
+### 4. Przygotowanie środowiska (PowerShell lub CMD):
+Będąc dalej w folderze projektu wykonaj komendy:
 > [!WARNING]
-> Nie zapomnij zdefiniować danych usera dla gita
+> System domyślnie blokuje uruchamianie skryptów PowerShell (tzw. Execution Policy) ze względów bezpieczeństwa. Musisz na chwilę poluzować te restrykcje dla obecnej sesji terminala.
+```PowerShell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+```
+Następnie wykorzystanie wirtualnego środowiska:
+```PowerShell
+python -m venv venv
+```
+```PowerShell
+.\venv\Scripts\activate
+```
+### 5. Instalacja zależności:
+```PowerShell
+python -m pip install --upgrade pip
+```
+```PowerShell
+pip install -e .
+```
+```PowerShell
+playwright install chromium
+```
+## Weryfikacja instalacji
+Aby sprawdzić, czy wszystko działa poprawnie, spróbuj uruchomić skrypt testowy pobrany z repozytorium:
+```bash
+python src/watcalendars/test.py
+```
+Skrypt ten sprawdzi tylko wersję Pythona, obecność wymaganych folderów oraz czy biblioteki zewnętrzne są zainstalowane.
