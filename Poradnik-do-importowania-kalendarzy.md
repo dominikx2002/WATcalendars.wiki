@@ -1,0 +1,2 @@
+Wybierz swoją platformę, aby zobaczyć szczegółowy poradnik krok po kroku.
+### <img src="https://raw.githubusercontent.com/apple/swift-artwork/main/apple-logo.png" height="25" align="middle"> Apple Calendar (iPhone / iOS)
