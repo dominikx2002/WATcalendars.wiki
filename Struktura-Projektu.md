@@ -1,4 +1,4 @@
-### _Drzewo uproszczone i wygenerowane za pomocą komendy tree -a na Ubuntu_
+_Drzewo uproszczone i wygenerowane za pomocą komendy tree -a na Ubuntu_
 ```
 WATcalendars/
 ├── .github/workflows/                 # Automatyzacja (GitHub Actions - Daily Full Scrape)
