@@ -37,3 +37,21 @@ WATcalendars/
 ├── pyproject.toml                     # Konfiguracja projektu i zależności
 └── test.py                            # Skrypt testowy
 ```
+<br>
+
+Poniżej zostaną opisane wszystkie skrypty i pliki, których zrozumienie może być przydatne w modyfikacji kodu w kolejności od wywoływania skryptów:
+### 1. Plik z linkami pracowników `url_for_employees.json`:
+Wszystkie dane w pliku są ustrukturyzowane jako słownik (obiekt JSON), a głównym kluczem jest "`usos`". Grupuje on informacje i adresy URL powiązane bezspośrednio z systemem USOS WAT, co pozwala potencjalnie w przyszłości łatwo rozszerzyć plik o inne źródła danych (np. pod kluczami "moodle", "bip" u in.). Przechowuje on listę (tablicę) adresów.
+<br>Główny wpis (obiekt z URL_em):
+Wewnątrz listy znajduje się dokładnie jeden obiekt (słownik), który definiuje punkt startowy, z którego algorytmy wyciągające dane rozpoczną swoje działanie. 
+<br>Posiada on dwie wartości:
+<br>`"url": "https://usos.wat.edu.pl/kontroler.php?_action=katalog2/osoby/pracownicyJednostki&jed_org_kod=A000000"`
+<br>Jest to najważniejsza informacja z całego pliku. Link ten wskazuje bezpośrednio do otwartego kontrolera USOS, odpowiadającego za wyświetlanie tzw. katalogu głównego osób i pracowników wszystkich jednostek strukturalnych WAT.
+Zwróć uwagę na parametr `jed_org_kod=A000000` — to wewnętrzny identyfikator pierwszej strony wyświetlającej pracowników. Skrypt scrapujący pracowników nie scrapuje z pojedynczej strony, a rozpoczyna globalne przechodzenie przez wszystkie strony z jednego centralnego miejsca dodając odpowiednią końcówkę do linku co jest wyjaśnione w skrypcie `watemployees.py`.
+<br>`"description": "USOS server - employees"`
+<br>To proste pole pomocnicze, pełniące funkcję notatki dla dewelopera, tłumaczące przeznaczenie tego specyficznego linku.
+<br>
+<br>Jest to elastyczne rozwiązanie – jeśli URL całego usosa lub format API z pracowników zmieni się w przyszłości, wystarczy zaktualizować ten jeden plik bez modyfikowania logiki kodu w Pythonie.
+
+
+ 
