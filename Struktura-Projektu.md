@@ -40,7 +40,7 @@ WATcalendars/
 <br>
 
 Poniżej zostaną opisane wszystkie skrypty i pliki, których zrozumienie może być przydatne w modyfikacji kodu w kolejności od wywoływania skryptów:
-### 1. Plik z linkami pracowników `url_for_employees.json`:
+### `url_for_employees.json`:
 Wszystkie dane w pliku są ustrukturyzowane jako słownik (obiekt JSON), a głównym kluczem jest "`usos`". Grupuje on informacje i adresy URL powiązane bezspośrednio z systemem USOS WAT, co pozwala potencjalnie w przyszłości łatwo rozszerzyć plik o inne źródła danych (np. pod kluczami "moodle", "bip" u in.). Przechowuje on listę (tablicę) adresów.
 <br>Główny wpis (obiekt z URL_em):
 Wewnątrz listy znajduje się dokładnie jeden obiekt (słownik), który definiuje punkt startowy, z którego algorytmy wyciągające dane rozpoczną swoje działanie. 
@@ -52,6 +52,26 @@ Zwróć uwagę na parametr `jed_org_kod=A000000` — to wewnętrzny identyfikato
 <br>To proste pole pomocnicze, pełniące funkcję notatki dla dewelopera, tłumaczące przeznaczenie tego specyficznego linku.
 <br>
 <br>Jest to elastyczne rozwiązanie – jeśli URL całego usosa lub format API z pracowników zmieni się w przyszłości, wystarczy zaktualizować ten jeden plik bez modyfikowania logiki kodu w Pythonie.
+
+### `url_for_group.json`:
+Plik konfiguracyjny odpowiedzialny za nawigację po planach zajęć studentów i posiadający niejednolitą strukturę planów zajęć poszczególnych wydziałów WAT.
+<br>Jest to obiekt JSON, w którym kluczami są identyfikatory poszczególnych wydziałów (np. `ioe_groups`, `wcy_groups`). Wojskowa Akademia Techniczna nie ma jednego, centralnego (lub scentralizowanego w tym samym formacie) systemu udostępniania planów dla studentów (część używa eksportów XML programu aSc Plany Lekcji, część generuje pliki HTML, a jeszcze inni własnych podstron na CMS).
+Dlatego ten plik służy jako drogowskaz dla scraperów, mówiąc każdemu dedykowanemu skryptowi z folderu `groups/`, gdzie dokładnie ma szukać danych dla "swojego" wydziału.
+W pliku możemy zaobserwować trzy główne "formaty" lub strategie publikowania planów przez wydziały, z którymi kod musi sobie radzić:
+1. Format index.xml z podziałem na semestr Letni/Zimowy
+Wydziały IOE, WEL, WIM, WLO oraz w nieco innej formie WTC.
+<br>Skrypt nie musi tu przeszukiwać stron HTML ("scrapować" wizualnej strony). Może po prostu pobrać plik XML (odzielnie dla semestru letniego i zimowego) i błyskawicznie wyciągnąć z niego id/linki do wszystkich grup i ich kalendarzy. Jest to najszybszy i najmniej podatny na błędy sposób. Wchodząc w `db/groups_url/wel_groups_url/` widzimy, że dla wydziału WEL generują się dwa osobne pliki `.json` (lato, zima).
+2. Format pojedynczego adresu URL (Strony WWW do scrapowania)
+Wydziały WCY, WML.
+<br>Mamy tu podany tylko jeden bazowy adres. Dlaczego? Tutaj pojawia się problem z dystrybucją tych planów przez wydziały. Wydział Cybernetyki udostępnia plany dla innych semestrów, natomiast link do planu zajęć innego niż aktualny nie posiada tak zwanego "friendlyURL". Nie jestem w stanie zrozumieć dlaczego poprzedni semestr w linku posiada niezrozumiałe dla mnie cyfry. Z kolei wydział WML po prostu nie udostępnia planów z innych semestrów niż aktualny.
+Skrypty groups_wcy.py i groups_wml.py muszą wejść na te adresy URL, pobrać kod HTML strony i przy pomocy parsera (np. BeautifulSoup) odnaleźć wszystkie interaktywne linki (tagi `<a>`) prowadzące do konkretnych podstron z planami grup.
+3. Format oparty na subkategoriach i formatowaniu kluczy (Skomplikowany schemat WIG)
+Wydział WIG.
+<br>WIG trzyma plany głęboko ukryte w strukturze CMS. Co więcej, używa struktury opartej na kategoriach. Zwróć uwagę na ciąg `{kategoria}`.
+<br>Skrypt groups_wig.py ma zdecydowanie najtrudniejsze zadanie. W pierwszej kolejności wchodzi na `url_podkategoria`, parsuje HTML, by znaleźć dostępne "kategorie" lub "subkategorie", a następnie dla każdej wyciągniętej nazwy dynamicznie formuje nowy adres `url_kategoria`, podmieniając `{kategoria}` na fragment docelowy przy użyciu `f-string` z Pythona (lub metody `.format()`).
+`url_for_group.json` to klasyczny wzorzec "Rozdzielenia konfiguracji od kodu" (Separation of Concerns). Jeśli dziekanat WLO postanowi zmienić ścieżkę do planów np. z /planzajec/ na /harmonogram/, nie musisz przebijać się przez tysiące linii kodu w Pythonie. Wystarczy zamienić jednego stringa w tym pliku. Moduł ładujący (np. `utils/url_loader.py` lub `utils/groups_loader.py`) przekazuje te punkty startowe do poszczególnych modułów wydziałowych podczas budowania bazy linków do kalendarzy.
+
+
 
 
  
