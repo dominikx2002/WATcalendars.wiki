@@ -1,3 +1,4 @@
+### _Drzewo uproszczone i wygenerowane za pomocą komendy tree -a na Ubuntu_
 ```
 WATcalendars/
 ├── .github/workflows/                 # Automatyzacja (GitHub Actions - Daily Full Scrape)
@@ -36,4 +37,3 @@ WATcalendars/
 ├── pyproject.toml                     # Konfiguracja projektu i zależności
 └── test.py                            # Skrypt testowy
 ```
-_Drzewo uproszczone i wygenerowane za pomocą komendy tree -a na Ubuntu_
